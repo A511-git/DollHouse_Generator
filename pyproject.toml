@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dollhouse-generator"
+version = "0.1.0"
+description = "Modular 3D DollHouse Reconstruction and Architectural Registration Engine"
+authors = [{ name = "DollHouse Team" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.22.0",
+    "scipy>=1.9.0",
+    "opencv-python>=4.6.0",
+]
+
+[project.optional-dependencies]
+open3d = ["open3d>=0.17.0"]
+torch = ["torch>=2.0.0"]
+all = ["open3d>=0.17.0", "torch>=2.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dollhouse*"]

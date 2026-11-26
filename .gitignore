@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+.env
+.python-version
+
+# Test / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Ignore captured data & generated outputs by default
+input/*
+output/*
+
+# Keep this scene input tracked
+!input/LBA/
+!input/LBA/**
+
+# Keep these baseline outputs tracked
+!output/LBA_no_callibration_ceiling_removed/
+!output/LBA_no_callibration_ceiling_removed/**
+!output/LBA_no_callibration_with_ceiling/
+!output/LBA_no_callibration_with_ceiling/**

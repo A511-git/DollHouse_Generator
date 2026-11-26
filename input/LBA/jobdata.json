@@ -1,0 +1,696 @@
+[{
+  "jobId": "14DKm3gyCI",
+  "arKitData": {
+    "origin": {
+      "x": 4.530245304107666,
+      "y": -1.1361976861953735,
+      "z": -10.77747631072998
+    },
+    "destination": {
+      "x": 6.842198848724365,
+      "y": -1.1560932397842407,
+      "z": -6.259544849395752
+    },
+    "vector": {
+      "x": 2.311953544616699,
+      "y": -0.019895553588867188,
+      "z": 4.5179314613342285
+    },
+    "distanceMeters": 5.07515811920166,
+    "capturedAt": "2026-11-19T22:44:17Z",
+    "originPose": [
+      0.41432228684425354,
+      0,
+      0.9101302027702332,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.9101302027702332,
+      0,
+      0.41432228684425354,
+      0,
+      4.530245304107666,
+      -1.1361976861953735,
+      -10.77747631072998,
+      1
+    ],
+    "destinationPose": [
+      -0.5654674768447876,
+      0,
+      0.8247705698013306,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.8247705698013306,
+      0,
+      -0.5654674768447876,
+      0,
+      6.842198848724365,
+      -1.1560932397842407,
+      -6.259544849395752,
+      1
+    ],
+    "originHeading": 65.52336042706983,
+    "destinationHeading": 124.4347638836262,
+    "horizontalDistanceMeters": 5.0751190185546875
+  },
+  "arkitCapture": {
+    "worldAlignment": "gravity",
+    "pose": "cameraToColumn",
+    "axes": "camera: +X right, +Y up, look -Z; column: origin at the column anchor, +Y up, yaw0 along the anchor -Z on XZ; world = columnToWorld * cameraToColumn",
+    "units": "meters",
+    "matrixOrder": "columnMajor",
+    "imageOrientation": "right",
+    "videoFormat": "1920x1440 @ 60fps hrRecommended=true",
+    "sphere": {
+      "radius": 0.30000001192092896,
+      "origin": [
+        -0.019701004028320312,
+        1.440362811088562,
+        -0.03763961791992186
+      ],
+      "headingAtPlace": 65.52336042706983,
+      "heightAboveFloor": 1.440362811088562
+    }
+  },
+  "scanChain": {
+    "chainId": "EFFB0534-76A0-47DF-82A9-9416DD28402F",
+    "index": 3,
+    "previousSessionId": "UwrTxNwMDP",
+    "nextSessionId": "KTDx9Bbeej"
+  },
+  "magneticHeading": 63.125520642566
+},
+{
+  "jobId": "9oPhlqgwrM",
+  "arKitData": {
+    "origin": {
+      "x": 0.817541778087616,
+      "y": -1.2810934782028198,
+      "z": 0.6115512847900391
+    },
+    "destination": {
+      "x": 4.2328972816467285,
+      "y": -1.3396316766738892,
+      "z": 7.505166530609131
+    },
+    "vector": {
+      "x": 3.4153554439544678,
+      "y": -0.058538198471069336,
+      "z": 6.893615245819092
+    },
+    "distanceMeters": 7.693504333496094,
+    "capturedAt": "2026-11-19T22:51:14Z",
+    "originPose": [
+      -0.8372512459754944,
+      0,
+      0.5468184947967529,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.5468184947967529,
+      0,
+      -0.8372512459754944,
+      0,
+      0.817541778087616,
+      -1.2810934782028198,
+      0.6115512847900391,
+      1
+    ],
+    "destinationPose": [
+      -0.8964634537696838,
+      0,
+      0.4431177079677582,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.4431177079677582,
+      0,
+      -0.8964635133743286,
+      0,
+      4.2328972816467285,
+      -1.3396316766738892,
+      7.505166530609131,
+      1
+    ],
+    "originHeading": 146.8509743899626,
+    "destinationHeading": 153.69703413754394,
+    "horizontalDistanceMeters": 7.693281650543213
+  },
+  "arkitCapture": {
+    "worldAlignment": "gravity",
+    "pose": "cameraToColumn",
+    "axes": "camera: +X right, +Y up, look -Z; column: origin at the column anchor, +Y up, yaw0 along the anchor -Z on XZ; world = columnToWorld * cameraToColumn",
+    "units": "meters",
+    "matrixOrder": "columnMajor",
+    "imageOrientation": "right",
+    "videoFormat": "1920x1440 @ 60fps hrRecommended=true",
+    "sphere": {
+      "radius": 0.30000001192092896,
+      "origin": [
+        -0.015548169612884516,
+        1.4498313665390015,
+        -0.1330636739730835
+      ],
+      "headingAtPlace": 146.8509743899626,
+      "heightAboveFloor": 1.4498313665390015
+    }
+  },
+  "scanChain": {
+    "chainId": "EFFB0534-76A0-47DF-82A9-9416DD28402F",
+    "index": 8,
+    "previousSessionId": "Vl1QyObJ1C",
+    "nextSessionId": "sAHiABwkaK"
+  },
+  "magneticHeading": 135.73764806768546
+},
+{
+  "jobId": "KTDx9Bbeej",
+  "arKitData": {
+    "origin": {
+      "x": 6.815700531005859,
+      "y": -1.1560932397842407,
+      "z": -6.3304290771484375
+    },
+    "destination": {
+      "x": 6.2888922691345215,
+      "y": -1.1866239309310913,
+      "z": -2.3932459354400635
+    },
+    "vector": {
+      "x": -0.5268082618713379,
+      "y": -0.030530691146850586,
+      "z": 3.937183141708374
+    },
+    "distanceMeters": 3.972388505935669,
+    "capturedAt": "2026-11-19T22:45:34Z",
+    "originPose": [
+      -0.5654674768447876,
+      0,
+      0.8247705698013306,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.8247705698013306,
+      0,
+      -0.5654674768447876,
+      0,
+      6.815700531005859,
+      -1.1560932397842407,
+      -6.3304290771484375,
+      1
+    ],
+    "destinationPose": [
+      -0.7905969023704529,
+      0,
+      -0.6123369336128235,
+      0,
+      0,
+      0.9999999403953552,
+      0,
+      0,
+      0.6123369336128235,
+      0,
+      -0.7905968427658081,
+      0,
+      6.2888922691345215,
+      -1.1866239309310913,
+      -2.3932459354400635,
+      1
+    ],
+    "originHeading": 124.4347638836262,
+    "destinationHeading": 217.75866899475497,
+    "horizontalDistanceMeters": 3.972271203994751
+  },
+  "arkitCapture": {
+    "worldAlignment": "gravity",
+    "pose": "cameraToColumn",
+    "axes": "camera: +X right, +Y up, look -Z; column: origin at the column anchor, +Y up, yaw0 along the anchor -Z on XZ; world = columnToWorld * cameraToColumn",
+    "units": "meters",
+    "matrixOrder": "columnMajor",
+    "imageOrientation": "right",
+    "videoFormat": "1920x1440 @ 60fps hrRecommended=true",
+    "sphere": {
+      "radius": 0.30000001192092896,
+      "origin": [
+        -0.02650165557861328,
+        1.4037092924118042,
+        -0.0708761215209961
+      ],
+      "headingAtPlace": 124.4347638836262,
+      "heightAboveFloor": 1.4037092924118042
+    }
+  },
+  "scanChain": {
+    "chainId": "EFFB0534-76A0-47DF-82A9-9416DD28402F",
+    "index": 4,
+    "previousSessionId": "14DKm3gyCI",
+    "nextSessionId": "ZWZp8HU0Lb"
+  },
+  "magneticHeading": 127.77351907870191
+},
+{
+  "jobId": "P5X8UjCDDn",
+  "arKitData": {
+    "origin": {
+      "x": -0.7247275114059448,
+      "y": -1.2408769130706787,
+      "z": -2.5614795684814453
+    },
+    "destination": {
+      "x": 2.0799992084503174,
+      "y": -1.2500137090682983,
+      "z": -0.6978091597557068
+    },
+    "vector": {
+      "x": 2.8047266006469727,
+      "y": -0.009136795997619629,
+      "z": 1.8636703491210938
+    },
+    "distanceMeters": 3.3674681186676025,
+    "capturedAt": "2026-11-19T22:48:24Z",
+    "originPose": [
+      -0.9995310306549072,
+      0,
+      0.030620945617556572,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.030620945617556572,
+      0,
+      -0.999531090259552,
+      0,
+      -0.7247275114059448,
+      -1.2408769130706787,
+      -2.5614795684814453,
+      1
+    ],
+    "destinationPose": [
+      -0.39069101214408875,
+      0,
+      0.9205219149589539,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.9205219149589539,
+      0,
+      -0.39069101214408875,
+      0,
+      2.0799992084503174,
+      -1.2500137090682983,
+      -0.6978091597557068,
+      1
+    ],
+    "originHeading": 178.2452752944154,
+    "destinationHeading": 112.99750066515821,
+    "horizontalDistanceMeters": 3.3674557209014893
+  },
+  "arkitCapture": {
+    "worldAlignment": "gravity",
+    "pose": "cameraToColumn",
+    "axes": "camera: +X right, +Y up, look -Z; column: origin at the column anchor, +Y up, yaw0 along the anchor -Z on XZ; world = columnToWorld * cameraToColumn",
+    "units": "meters",
+    "matrixOrder": "columnMajor",
+    "imageOrientation": "right",
+    "videoFormat": "1920x1440 @ 60fps hrRecommended=true",
+    "sphere": {
+      "radius": 0.30000001192092896,
+      "origin": [
+        -0.05016855150461199,
+        1.2541289329528809,
+        -0.2856299579143524
+      ],
+      "headingAtPlace": 178.2452752944154,
+      "heightAboveFloor": 1.2541289329528809
+    }
+  },
+  "scanChain": {
+    "chainId": "EFFB0534-76A0-47DF-82A9-9416DD28402F",
+    "index": 6,
+    "previousSessionId": "ZWZp8HU0Lb",
+    "nextSessionId": "Vl1QyObJ1C"
+  },
+  "magneticHeading": 178.4763296072098
+},
+{
+  "jobId": "UwrTxNwMDP",
+  "arKitData": {
+    "origin": {
+      "x": -2.0033915042877197,
+      "y": -1.1240659952163696,
+      "z": -8.164894104003906
+    },
+    "destination": {
+      "x": 4.662866592407227,
+      "y": -1.1762677431106567,
+      "z": -10.704683303833008
+    },
+    "vector": {
+      "x": 6.666257858276367,
+      "y": -0.05220174789428711,
+      "z": -2.5397891998291016
+    },
+    "distanceMeters": 7.133880615234375,
+    "capturedAt": "2026-11-19T22:42:54Z",
+    "originPose": [
+      -0.7586255073547363,
+      0,
+      -0.6515269875526428,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0.6515269875526428,
+      0,
+      -0.7586255073547363,
+      0,
+      -2.0033915042877197,
+      -1.1240659952163696,
+      -8.164894104003906,
+      1
+    ],
+    "destinationPose": [
+      0.41432228684425354,
+      0,
+      0.9101302027702332,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.9101302027702332,
+      0,
+      0.41432228684425354,
+      0,
+      4.662866592407227,
+      -1.1762677431106567,
+      -10.704683303833008,
+      1
+    ],
+    "originHeading": 220.65683322333186,
+    "destinationHeading": 65.52336042706983,
+    "horizontalDistanceMeters": 7.1336894035339355
+  },
+  "arkitCapture": {
+    "worldAlignment": "gravity",
+    "pose": "cameraToColumn",
+    "axes": "camera: +X right, +Y up, look -Z; column: origin at the column anchor, +Y up, yaw0 along the anchor -Z on XZ; world = columnToWorld * cameraToColumn",
+    "units": "meters",
+    "matrixOrder": "columnMajor",
+    "imageOrientation": "right",
+    "videoFormat": "1920x1440 @ 60fps hrRecommended=true",
+    "sphere": {
+      "radius": 0.30000001192092896,
+      "origin": [
+        0.13402841985225677,
+        1.4629136323928833,
+        0.04184243455529213
+      ],
+      "headingAtPlace": 220.65683322333186,
+      "heightAboveFloor": 1.4629136323928833
+    }
+  },
+  "scanChain": {
+    "chainId": "EFFB0534-76A0-47DF-82A9-9416DD28402F",
+    "index": 2,
+    "previousSessionId": "zihGHBKMFc",
+    "nextSessionId": "14DKm3gyCI"
+  },
+  "magneticHeading": 223.02287840615625
+},
+{
+  "jobId": "Vl1QyObJ1C",
+  "arKitData": {
+    "origin": {
+      "x": 1.879563331604004,
+      "y": -1.2500123977661133,
+      "z": -0.6179141402244568
+    },
+    "destination": {
+      "x": 0.8333677053451538,
+      "y": -1.280556559562683,
+      "z": 0.744804859161377
+    },
+    "vector": {
+      "x": -1.04619562625885,
+      "y": -0.030544161796569824,
+      "z": 1.3627190589904785
+    },
+    "distanceMeters": 1.7182728052139282,
+    "capturedAt": "2026-11-19T22:49:51Z",
+    "originPose": [
+      -0.39069101214408875,
+      0,
+      0.9205219149589539,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.9205219149589539,
+      0,
+      -0.39069101214408875,
+      0,
+      1.879563331604004,
+      -1.2500123977661133,
+      -0.6179141402244568,
+      1
+    ],
+    "destinationPose": [
+      -0.8372512459754944,
+      0,
+      0.5468184947967529,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.5468184947967529,
+      0,
+      -0.8372512459754944,
+      0,
+      0.8333677053451538,
+      -1.280556559562683,
+      0.744804859161377,
+      1
+    ],
+    "originHeading": 112.99750066515821,
+    "destinationHeading": 146.8509743899626,
+    "horizontalDistanceMeters": 1.718001365661621
+  },
+  "arkitCapture": {
+    "worldAlignment": "gravity",
+    "pose": "cameraToColumn",
+    "axes": "camera: +X right, +Y up, look -Z; column: origin at the column anchor, +Y up, yaw0 along the anchor -Z on XZ; world = columnToWorld * cameraToColumn",
+    "units": "meters",
+    "matrixOrder": "columnMajor",
+    "imageOrientation": "right",
+    "videoFormat": "1920x1440 @ 60fps hrRecommended=true",
+    "sphere": {
+      "radius": 0.30000001192092896,
+      "origin": [
+        -0.2004404067993164,
+        1.44831383228302,
+        0.0799025297164917
+      ],
+      "headingAtPlace": 112.99750066515821,
+      "heightAboveFloor": 1.44831383228302
+    }
+  },
+  "scanChain": {
+    "chainId": "EFFB0534-76A0-47DF-82A9-9416DD28402F",
+    "index": 7,
+    "previousSessionId": "P5X8UjCDDn",
+    "nextSessionId": "9oPhlqgwrM"
+  },
+  "magneticHeading": 107.99692332685264
+},
+{
+  "jobId": "sAHiABwkaK",
+  "arKitData": {
+    "origin": {
+      "x": 4.1308979988098145,
+      "y": -1.3396233320236206,
+      "z": 7.347159385681152
+    },
+    "destination": {
+      "x": 10.53182315826416,
+      "y": -1.494736671447754,
+      "z": 21.418987274169922
+    },
+    "vector": {
+      "x": 6.400925159454346,
+      "y": -0.1551133394241333,
+      "z": 14.07182788848877
+    },
+    "distanceMeters": 15.460021018981934,
+    "capturedAt": "2026-11-19T22:52:46Z",
+    "originPose": [
+      -0.8964634537696838,
+      0,
+      0.4431177079677582,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.4431177079677582,
+      0,
+      -0.8964635133743286,
+      0,
+      4.1308979988098145,
+      -1.3396233320236206,
+      7.347159385681152,
+      1
+    ],
+    "destinationPose": [
+      -0.9112006425857544,
+      0,
+      0.4119628965854645,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.4119628965854645,
+      0,
+      -0.9112006425857544,
+      0,
+      10.53182315826416,
+      -1.494736671447754,
+      21.418987274169922,
+      1
+    ],
+    "originHeading": 153.69703413754394,
+    "destinationHeading": 155.67179481198698,
+    "horizontalDistanceMeters": 15.459242820739746
+  },
+  "arkitCapture": {
+    "worldAlignment": "gravity",
+    "pose": "cameraToColumn",
+    "axes": "camera: +X right, +Y up, look -Z; column: origin at the column anchor, +Y up, yaw0 along the anchor -Z on XZ; world = columnToWorld * cameraToColumn",
+    "units": "meters",
+    "matrixOrder": "columnMajor",
+    "imageOrientation": "right",
+    "videoFormat": "1920x1440 @ 60fps hrRecommended=true",
+    "sphere": {
+      "radius": 0.30000001192092896,
+      "origin": [
+        -0.10201072692871094,
+        1.360970377922058,
+        -0.15800189971923828
+      ],
+      "headingAtPlace": 153.69703413754394,
+      "heightAboveFloor": 1.360970377922058
+    }
+  },
+  "scanChain": {
+    "chainId": "EFFB0534-76A0-47DF-82A9-9416DD28402F",
+    "index": 9,
+    "previousSessionId": "9oPhlqgwrM",
+    "nextSessionId": "DSyaOrAiq4"
+  },
+  "magneticHeading": 151.4945007674905
+},
+{
+  "jobId": "zihGHBKMFc",
+  "arKitData": {
+    "origin": {
+      "x": -0.11884990334510803,
+      "y": -1.0672194957733154,
+      "z": -10.463586807250977
+    },
+    "destination": {
+      "x": -2.1374199390411377,
+      "y": -1.1240659952163696,
+      "z": -8.20673656463623
+    },
+    "vector": {
+      "x": -2.0185699462890625,
+      "y": -0.0568464994430542,
+      "z": 2.256850242614746
+    },
+    "distanceMeters": 3.0284035205841064,
+    "capturedAt": "2026-11-19T22:41:35Z",
+    "originPose": [
+      0.9909030199050903,
+      0,
+      0.13457746803760529,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.13457746803760529,
+      0,
+      0.9909030199050903,
+      0,
+      -0.11884990334510803,
+      -1.0672194957733154,
+      -10.463586807250977,
+      1
+    ],
+    "destinationPose": [
+      -0.7586255073547363,
+      0,
+      -0.6515269875526428,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0.6515269875526428,
+      0,
+      -0.7586255073547363,
+      0,
+      -2.1374199390411377,
+      -1.1240659952163696,
+      -8.20673656463623,
+      1
+    ],
+    "originHeading": 7.7341875616382625,
+    "destinationHeading": 220.65683322333186,
+    "horizontalDistanceMeters": 3.0278701782226562
+  },
+  "arkitCapture": {
+    "worldAlignment": "gravity",
+    "pose": "cameraToColumn",
+    "axes": "camera: +X right, +Y up, look -Z; column: origin at the column anchor, +Y up, yaw0 along the anchor -Z on XZ; world = columnToWorld * cameraToColumn",
+    "units": "meters",
+    "matrixOrder": "columnMajor",
+    "imageOrientation": "right",
+    "videoFormat": "1920x1440 @ 60fps hrRecommended=true",
+    "sphere": {
+      "radius": 0.30000001192092896,
+      "origin": [
+        -0.14168447256088257,
+        1.4431368112564087,
+        0.02432948164641857
+      ],
+      "headingAtPlace": 7.7341875616382625,
+      "heightAboveFloor": 1.4431368112564087
+    }
+  },
+  "scanChain": {
+    "chainId": "EFFB0534-76A0-47DF-82A9-9416DD28402F",
+    "index": 1,
+    "previousSessionId": null,
+    "nextSessionId": "UwrTxNwMDP"
+  },
+  "magneticHeading": 5.860489647908805
+}]
